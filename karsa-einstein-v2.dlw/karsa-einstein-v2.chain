@@ -4,6 +4,6 @@ slug  : karsa-einstein-v2
 seal  : 261dda7a82e4fea02864bc799034f927f9d882fda2f7f2f8d5f11d23f53c64a9
 prev  : 57266737d4ff04c9479fa0e00c122c02b5285b84136eef0324f1fa8f9ba5c4aa
 link  : 3b9b294cbbefb47ff534230afd75f0aad04bbe579f6e8d5a65bbd23e4447dc8e
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
