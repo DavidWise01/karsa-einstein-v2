@@ -1,0 +1,11 @@
+{
+  "badge": "DLW-KARSA_EINSTEIN_V2",
+  "name": "KARSA // ANALYTICAL ENGINE · KAR",
+  "universe": "TECHNĒ",
+  "moniker": "⟦KARSA // ANALYTICAL ENGINE · KAR:karsa-einstein-v2:261dda⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "261dda7a82e4fea02864bc799034f927f9d882fda2f7f2f8d5f11d23f53c64a9",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
